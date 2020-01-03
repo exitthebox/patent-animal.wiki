@@ -14,6 +14,7 @@ _As a side note, I spent a year learning Java and wrote a few Spring programs th
 * Side Menu
     * HTML template for this is in the app.component html and ts files. The TS file contains a hard-coded list of the pages contained in the menu. The HTML file loops over the list and displays the page names with their links.
     * Routing for these pages is done in the [app.routing.module.ts](https://github.com/exitthebox/patent-animal/blob/master/src/app/app-routing.module.ts) file. It first routes to the tabs router, then the tabs router links to the page.
+    * Auth0 is used to along with [CanActivate] to restrict search pages to signed up users.
 ### Pages
 * Home
     * Information about home page
