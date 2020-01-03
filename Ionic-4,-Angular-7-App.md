@@ -37,7 +37,7 @@ _As a side note, I spent a year learning Java and wrote a few Spring programs th
             * ionFocus is fired when a user clicks into the search bar. It will also call a function to clear the cache.
             * ionChange is fired when text in the field changes. It is throttled by the debounce setting of 500 milliseconds. It sends an observable called searchTerm which contains the text value in the search.
             * ngModel is used to pass the search term for pagination
-
+        * The title page is used throughout the application to display the results list 
 * Description
 * Claim
 * Classification
