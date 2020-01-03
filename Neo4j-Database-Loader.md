@@ -1,1 +1,1 @@
-Describe how the data is retrieved from the zip files, extracted, loaded, and XML processed on digital ocean commodity hardware.
+Describe how the data is retrieved from the zip files, extracted, loaded, and XML processed on digital ocean commodity hardware. Don't forget the S3 part and the naming convention.
