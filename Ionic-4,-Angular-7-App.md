@@ -1,0 +1,21 @@
+`Details on the pages, components, directives, services, etc.`
+
+This app was intended to be a mobile front-end for searching the Patent Animal knowledge graph I built in Neo4j. I wanted to stay roughly within the same coding language so I picked Ionic 4 as my development platform. It would allow me to write in Typescript and JavaScript in the confines of a platform focused on Angular 7. I would be interested in learning Swift some day to build a pure IOS app, but I made the decision early on to focus on TS/JS because it has evolved into a modern performant language that can be used in both the front end and back end. 
+
+_As a side note, I spent a year learning Java and wrote a few Spring programs that loaded data into Neo4j, but I found them to be really slow so I abandoned Java and rewrote the programs in asynchronous Node.js._
+
+## Pages
+* Home
+    * Information about home page
+* Title
+* Description
+* Claim
+* Classification
+* Abstract
+* Related Attorneys
+* Related Patents
+* Search by Inventor
+* Search by Owner
+* Search by Document Number
+* Help
+* Sign in/out

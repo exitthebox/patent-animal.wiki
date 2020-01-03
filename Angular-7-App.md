@@ -1,1 +1,0 @@
-Details on the pages, components, directives, services, etc.
