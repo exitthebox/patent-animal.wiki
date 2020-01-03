@@ -12,6 +12,8 @@ _As a side note, I spent a year learning Java and wrote a few Spring programs th
     * The HTML Template is hard-coded to show Home, Title, Description, Claim, and Classification page links
     * The page routing for the Tabs is done in the [tabs.router.module.ts](https://github.com/exitthebox/patent-animal/blob/master/src/app/tabs/tabs.router.module.ts) file
 * Side Menu
+    * HTML template for this is in the app.component html and ts files. The TS file contains a hard-coded list of the pages contained in the menu. The HTML file loops over the list and displays the page names with their links.
+    * Routing for these pages is done in the [app.routing.module.ts](https://github.com/exitthebox/patent-animal/blob/master/src/app/app-routing.module.ts) file. It first routes to the tabs router, then the tabs router links to the page.
 ### Pages
 * Home
     * Information about home page
@@ -33,3 +35,5 @@ _As a side note, I spent a year learning Java and wrote a few Spring programs th
 ## Directives
 
 ## Services
+
+## Authentication using Auth0
