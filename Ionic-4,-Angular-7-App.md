@@ -5,6 +5,11 @@ This app was intended to be a mobile front-end for searching the Patent Animal k
 _As a side note, I spent a year learning Java and wrote a few Spring programs that loaded data into Neo4j, but I found them to be really slow so I abandoned Java and rewrote the programs in asynchronous Node.js._
 
 ## Pages
+
+### Structure of Ionic App
+* Tabs
+* Side Menu
+### Pages
 * Home
     * Information about home page
 * Title
