@@ -8,6 +8,9 @@ _As a side note, I spent a year learning Java and wrote a few Spring programs th
 
 ### Structure of Ionic App
 * Tabs
+    * I used the **Ionic Tabs** template when creating this app from scratch.
+    * The HTML Template is hard-coded to show Home, Title, Description, Claim, and Classification page links
+    * The page routing for the Tabs is done in the [tabs.router.module.ts](https://github.com/exitthebox/patent-animal/blob/master/src/app/tabs/tabs.router.module.ts) file
 * Side Menu
 ### Pages
 * Home
