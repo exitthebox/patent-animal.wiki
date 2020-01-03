@@ -17,8 +17,20 @@ _As a side note, I spent a year learning Java and wrote a few Spring programs th
 * Auth0 is used to along with [CanActivate] to restrict search pages to signed up users.
 ### Pages
 * Home
-    * Information about home page
+    * Information about what the app does. Landing page.
 * Title
+    * Allows users to search title text for key words across the entire data set.
+    * The code used for the search bar is repeated  for almost every other search page:
+`<ion-searchbar 
+    placeholder="Title Search" 
+    searchIcon="search"
+    debounce="500" 
+    (ionClear)="clearArray()"
+    (ionFocus)="clearArray()"
+    (ionChange)="searchTerm$.next($event.target?.value)"
+    
+    [(ngModel)]="searchTermInput"
+  >`
 * Description
 * Claim
 * Classification
