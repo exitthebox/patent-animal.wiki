@@ -22,16 +22,22 @@ _As a side note, I spent a year learning Java and wrote a few Spring programs th
     * Allows users to search title text for key words across the entire data set.
     * The code used for the search bar is repeated  for almost every other search page:
 
-`<ion-searchbar 
-    placeholder="Title Search" 
+        * `<ion-searchbar
+    placeholder="Title Search"
     searchIcon="search"
-    debounce="500" 
+    debounce="500"
     (ionClear)="clearArray()"
     (ionFocus)="clearArray()"
     (ionChange)="searchTerm$.next($event.target?.value)"
-    
-    [(ngModel)]="searchTermInput"
-  >`
+    [(ngModel)]="searchTermInput">`
+        * This uses a number of Ionic directives to control its behavior.
+            * searchIcon is used to display the magnifying glass icon on the left side of the search bar
+            * debounce is used to delay the submission of the text to the Neo4j service for searching by 500 milliseconds. This eliminates the need for a search button to be pressed. 
+            * ionClear is fired when the search bar is cleared. It is calling a function that clears the previous search results from the cache.
+            * ionFocus is fired when a user clicks into the search bar. It will also call a function to clear the cache.
+            * ionChange is fired when text in the field changes. It is throttled by the debounce setting of 500 milliseconds. It sends an observable called searchTerm which contains the text value in the search.
+            * ngModel is used to pass the search term for pagination
+
 * Description
 * Claim
 * Classification
